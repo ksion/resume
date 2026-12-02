@@ -48,12 +48,13 @@ Georgia Institute of Technology, Atlanta, GA
   </div>
 </div>
 
-- Developer on a team in the CDC's Office of Financial Information Systems, supporting a portfolio of applications, principally a financial management application built on .NET Framework 4.8 and SQL Server.
-- Resolved high-visibility defects in a large legacy codebase, including long-standing latent issues.
-- Improved the performance of long-running processes, using BenchmarkDotNet to benchmark and validate optimizations.
-- Run long-running processes as Azure WebJobs, keeping them off the web request path so site functionality stays responsive within the constraints of a legacy .NET Framework application, and extended the core site with monitoring and progress reporting for those processes.
-- Contributing to a data archival initiative that retires historical data from large tables to improve application performance.
-- Author feature stories and help manage feature delivery as a senior member of the team.
+- Developer on a team in the CDC's Office of Financial Information Systems, supporting a portfolio of web applications, principally a financial management application built on .NET Framework 4.8, SQL Server, and LLBLGen Pro/Entity Framework.
+- Resolved high-visibility production defects reviewed by senior leadership, including a 10-year-old distribution calculation defect and a long-standing edge case in a request-approval workflow, with no regressions to existing behavior or the UI.
+- Improved the performance and storage use of a long-running fiscal year process through parallelization and multithreading, validated with BenchmarkDotNet (about 11% faster in lower environments).
+- Built Azure WebJobs infrastructure to move long-running processing off the web application, including monitoring and progress reporting in the core site.
+- Proposed a reusable, document-agnostic workflow architecture (a single orchestrator and role resolver) that shortened implementation and product owner feedback cycles across four new document types.
+- Remediate vulnerabilities from monthly OpenText Fortify static and WebInspect dynamic scans to keep applications compliant with federal security requirements.
+- Plan sprint work, lead analysis and design sessions, and run shadowing sessions to onboard new developers, reducing the team's dependence on a single subject matter expert.
 
 <div style="margin: 0 0 1em 0;">
   <div style="display: flex; justify-content: space-between;">
@@ -148,7 +149,7 @@ Georgia Institute of Technology, Atlanta, GA
 **Languages & Backend:** C#, .NET (Framework 4.8; .NET 6-8), ASP.NET Core, RESTful APIs, Entity Framework (EF Core), LINQ, dependency injection  
 **Frontend:** React, HTML, CSS, Javascript, jQuery  
 **Databases & Stores:** SQL Server, Oracle, Cosmos DB, Azure Blob/Table Storage, SQLite, Snowflake (Data Warehouse), Infor Birst  
-**Security & Auth:** OAuth 2.0, API authentication, token expiration, rate limiting, secure API design  
+**Security & Code Quality:** OpenText Fortify (static analysis), OpenText WebInspect (dynamic scanning), OAuth 2.0, API authentication, token expiration, rate limiting, secure API design  
 **Testing:** TDD, xUnit, NUnit, Moq, FakeItEasy, BenchmarkDotNet, unit/integration testing, desk-checking  
 **API Tooling:** Postman, Swagger / OpenAPI  
 **Cloud & DevOps:** Azure (App Service, WebJobs, Worker Services / VM-hosted background workers, AKS, Service Bus, Event Hubs), AWS (basic), Docker, Kubernetes, Azure DevOps, GitHub Actions, CI/CD  

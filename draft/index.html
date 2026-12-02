@@ -22,7 +22,7 @@
 {"@context":"https://schema.org","@type":"WebSite","description":"Markdown-based resume rendered via GitHub Pages with a CI/CD workflow using GitHub Actions","headline":"Keanna Sion","name":"resume","url":"https://ksion.github.io/resume/"}</script>
 <!-- End Jekyll SEO tag -->
 
-    <link rel="stylesheet" href="/resume/assets/css/style.css?v=7ac06f4692ae4fce36123efd85ee9939c8e4e7d4">
+    <link rel="stylesheet" href="/resume/assets/css/style.css?v=802112de36dfe33b8d8b8e385a2139d771ff601e">
     <!-- start custom head snippets, customize with your own _includes/head-custom.html file -->
 
 <!-- Setup Google Analytics -->
@@ -94,12 +94,13 @@ Georgia Institute of Technology, Atlanta, GA</p>
 </div>
 
 <ul>
-  <li>Developer on a team in the CDC’s Office of Financial Information Systems, supporting a portfolio of applications, principally a financial management application built on .NET Framework 4.8 and SQL Server.</li>
-  <li>Resolved high-visibility defects in a large legacy codebase, including long-standing latent issues.</li>
-  <li>Improved the performance of long-running processes, using BenchmarkDotNet to benchmark and validate optimizations.</li>
-  <li>Run long-running processes as Azure WebJobs, keeping them off the web request path so site functionality stays responsive within the constraints of a legacy .NET Framework application, and extended the core site with monitoring and progress reporting for those processes.</li>
-  <li>Contributing to a data archival initiative that retires historical data from large tables to improve application performance.</li>
-  <li>Author feature stories and help manage feature delivery as a senior member of the team.</li>
+  <li>Developer on a team in the CDC’s Office of Financial Information Systems, supporting a portfolio of web applications, principally a financial management application built on .NET Framework 4.8, SQL Server, and LLBLGen Pro/Entity Framework.</li>
+  <li>Resolved high-visibility production defects reviewed by senior leadership, including a 10-year-old distribution calculation defect and a long-standing edge case in a request-approval workflow, with no regressions to existing behavior or the UI.</li>
+  <li>Improved the performance and storage use of a long-running fiscal year process through parallelization and multithreading, validated with BenchmarkDotNet (about 11% faster in lower environments).</li>
+  <li>Built Azure WebJobs infrastructure to move long-running processing off the web application, including monitoring and progress reporting in the core site.</li>
+  <li>Proposed a reusable, document-agnostic workflow architecture (a single orchestrator and role resolver) that shortened implementation and product owner feedback cycles across four new document types.</li>
+  <li>Remediate vulnerabilities from monthly OpenText Fortify static and WebInspect dynamic scans to keep applications compliant with federal security requirements.</li>
+  <li>Plan sprint work, lead analysis and design sessions, and run shadowing sessions to onboard new developers, reducing the team’s dependence on a single subject matter expert.</li>
 </ul>
 
 <div style="margin: 0 0 1em 0;">
@@ -207,7 +208,7 @@ Georgia Institute of Technology, Atlanta, GA</p>
 <strong>Languages &amp; Backend:</strong> C#, .NET (Framework 4.8; .NET 6-8), ASP.NET Core, RESTful APIs, Entity Framework (EF Core), LINQ, dependency injection<br />
 <strong>Frontend:</strong> React, HTML, CSS, Javascript, jQuery<br />
 <strong>Databases &amp; Stores:</strong> SQL Server, Oracle, Cosmos DB, Azure Blob/Table Storage, SQLite, Snowflake (Data Warehouse), Infor Birst<br />
-<strong>Security &amp; Auth:</strong> OAuth 2.0, API authentication, token expiration, rate limiting, secure API design<br />
+<strong>Security &amp; Code Quality:</strong> OpenText Fortify (static analysis), OpenText WebInspect (dynamic scanning), OAuth 2.0, API authentication, token expiration, rate limiting, secure API design<br />
 <strong>Testing:</strong> TDD, xUnit, NUnit, Moq, FakeItEasy, BenchmarkDotNet, unit/integration testing, desk-checking<br />
 <strong>API Tooling:</strong> Postman, Swagger / OpenAPI<br />
 <strong>Cloud &amp; DevOps:</strong> Azure (App Service, WebJobs, Worker Services / VM-hosted background workers, AKS, Service Bus, Event Hubs), AWS (basic), Docker, Kubernetes, Azure DevOps, GitHub Actions, CI/CD<br />
