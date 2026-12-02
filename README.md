@@ -147,8 +147,8 @@ Georgia Institute of Technology, Atlanta, GA
 ### Core Skills
 **Digital Advertising:** Google Ads (formerly AdWords), Microsoft Advertising (formerly Bing Ads), Meta Ads, YouTube Data API, automated ad creative generation, campaign budgeting and pacing, search, display, social, video, and connected TV, ad platform API integrations, OEM compliance reporting  
 **Languages & Backend:** C#, .NET (Framework 4.8; .NET 6-8), ASP.NET Core, RESTful APIs, Entity Framework (EF Core), LINQ, dependency injection  
-**Frontend:** React, HTML, CSS, Javascript, jQuery  
-**Databases & Stores:** SQL Server, Oracle, Cosmos DB, Azure Blob/Table Storage, SQLite, Snowflake (Data Warehouse), Infor Birst  
+**Frontend:** React, HTML, CSS, JavaScript, jQuery  
+**Databases & Stores:** SQL Server, LLBLGen Pro, Oracle, Cosmos DB, Azure Blob/Table Storage, SQLite, Snowflake (Data Warehouse), Infor Birst  
 **Security & Code Quality:** OpenText Fortify (static analysis), OpenText WebInspect (dynamic scanning), OAuth 2.0, API authentication, token expiration, rate limiting, secure API design  
 **Testing:** TDD, xUnit, NUnit, Moq, FakeItEasy, BenchmarkDotNet, unit/integration testing, desk-checking  
 **API Tooling:** Postman, Swagger / OpenAPI  
