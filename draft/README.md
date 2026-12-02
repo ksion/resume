@@ -31,6 +31,7 @@ Georgia Institute of Technology, Atlanta, GA
 ### Certifications & Clearances
 - Certified Scrum Master (2022)
 - Federal Public Trust (Tier 2) (2026)
+
 ---
  
 ### Work Experience
